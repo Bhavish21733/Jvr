@@ -116,6 +116,16 @@ gtag('js', new Date());`,
         <Footer />
         <MobileBottomBar />
         <ScrollPopupModal />
+        {/* Lead CRM tracking: START (site: JVR Water Tank Cleaning Services, added 2026-12-05) */}
+        {/* Records leads, calls, WhatsApp clicks and visits in the Lead CRM (leadcrm20.netlify.app). To remove tracking, delete everything from START to END. */}
+        <script
+          src="https://leadcrm20.netlify.app/tracker/tracker.js"
+          defer
+          data-site="7510873a-7993-417c-9656-c6516013d5ec"
+          data-url="https://srv2196970.hstgr.cloud"
+          data-key="sb_publishable_Az92cs2DRFidBa1yPbzkrn_5zACthyj"
+        />
+        {/* Lead CRM tracking: END */}
       </body>
     </html>
   );
