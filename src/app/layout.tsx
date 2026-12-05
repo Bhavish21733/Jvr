@@ -89,6 +89,17 @@ export default function RootLayout({
   return (
     <html lang="en" className="scroll-smooth" suppressHydrationWarning>
       <head>
+        <script
+          async
+          src="https://www.googletagmanager.com/gtm.js?id=GTM-T3CPH9DM"
+        />
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());`,
+          }}
+        />
         <meta
           name="google-site-verification"
           content="p5wu1m9kcGEaFA1qgrUnBpgku4mSO1IxIUhlXa_HbHY"
